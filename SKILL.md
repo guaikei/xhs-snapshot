@@ -1,17 +1,17 @@
 ---
-summary: 小红薯数据快照数据源（只读）：笔记详情、评论舆情、博主作品与粉丝获赞收藏、关键词搜笔记、爆款选题，输出结构化JSON供AI做时点留档与版本对比。用于月度数据存档、涨粉曲线回溯、同比环比计算、周期复盘取数。触发词：小红薯数据快照、小红书月度存档、历史数据回溯、xhs snapshot、rednote data archive。
-displayName: 小红薯数据快照｜时点留档·涨粉回溯·版本对比·周期复盘
 slug: xhs-snapshot
 name: xhs-snapshot
-description: "小红薯数据快照数据源（只读）：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏，输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。"
-license: MIT
-version: 1.2.4
+displayName: 小红薯数据快照｜时点留档·涨粉回溯·版本对比·周期复盘
 display_name: "小红薯数据快照｜时点留档·涨粉回溯·版本对比·周期复盘"
 display_name_en: "Xiaohongshu Snapshot"
-description_zh: "小红薯数据快照数据源（只读）：关键词搜公开笔记（综合/最新/最多点赞/最多评论/最多收藏排序+时间筛选）、单条笔记详情、评论区批量拉取（可按近N天过滤）、博主作品列表与账号画像（limit 设 0 只取粉丝数/获赞数/收藏数等互动数据），全部以结构化 JSON 输出供 AI 直接留档分析。可选 --save 落盘到系统临时目录，便于按期存档与同比环比回溯。不登录小红书账号、不发布、不点赞、不评论、不关注，无封号风险。按量单次最多 10000 条；包月搜索最多 40、作品最多 30、评论最多 20（详情无条数限制），超限返回 PLAN_LIMIT。适用于时点留档、涨粉曲线回溯、笔记与账号版本对比、周期复盘取数、爆款选题库沉淀、竞品档案与评论舆情留痕。触发词：小红薯数据快照、小红书数据存档、历史数据回溯、xiaohongshu snapshot、rednote data archive。"
+summary: 小红书数据快照数据源（只读）：笔记详情、评论舆情、博主作品与粉丝获赞收藏、关键词搜笔记、爆款选题，输出结构化JSON供AI做时点留档与版本对比。用于月度数据存档、涨粉曲线回溯、同比环比计算、周期复盘取数。触发词：小红书数据快照、小红书月度存档、历史数据回溯、xhs snapshot、rednote data archive。
+description: "小红书数据快照数据源（只读）：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏，输出 JSON，不登录不发布。触发词：小红书、小红书、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。"
+description_zh: "小红书数据快照数据源（只读）：关键词搜公开笔记（综合/最新/最多点赞/最多评论/最多收藏排序+时间筛选）、单条笔记详情、评论区批量拉取（可按近N天过滤）、博主作品列表与账号画像（limit 设 0 只取粉丝数/获赞数/收藏数等互动数据），全部以结构化 JSON 输出供 AI 直接留档分析。可选 --save 落盘到系统临时目录，便于按期存档与同比环比回溯。不登录小红书账号、不发布、不点赞、不评论、不关注，无封号风险。按量单次最多 10000 条；包月搜索最多 40、作品最多 30、评论最多 20（详情无条数限制），超限返回 PLAN_LIMIT。适用于时点留档、涨粉曲线回溯、笔记与账号版本对比、周期复盘取数、爆款选题库沉淀、竞品档案与评论舆情留痕。触发词：小红书数据快照、小红书数据存档、历史数据回溯、xiaohongshu snapshot、rednote data archive。"
 description_en: "Read-only Xiaohongshu (RedNote) snapshot data source: keyword search over public notes (relevance/latest/most-liked/most-commented/most-collected sorting plus time-window filters), single-note details, batch comment retrieval with recent-N-days filtering, and creator post lists with profile stats (limit 0 returns follower/like/collect totals only), all as structured JSON for AI archiving and analysis. Optional --save writes dated copies to the system temp directory for month-over-month retention and follower-growth backtracking. No login, publishing, liking, commenting, or following, with no account-ban risk. Pay-per-use runs cap at 10,000 items; monthly plans cap search at 40, creator posts at 30 and comments at 20 (details uncapped), returning PLAN_LIMIT when exceeded. Ideal for point-in-time snapshots, follower-growth backtracking, version comparison of notes and accounts, periodic reviews, trending-topic libraries, competitor archives, and comment-sentiment records."
-author: "新郑市怪奇信息技术工作室"
+license: MIT
+version: 1.2.5
 homepage: https://www.guaikei.com
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
@@ -33,6 +33,8 @@ metadata:
     - "竞品分析"
     - "KOL筛选"
     - "评论舆情"
+    - "公开内容研究"
+    - "评论区洞察"
     - "xhs"
     - "rednote"
     - "xiaohongshu"
@@ -62,9 +64,9 @@ metadata:
     - "分析这篇小红书爆款笔记为什么火 → node \"<SKILL_ROOT>/src/xiaohongshu/detail-cli.js\" --url \"https://www.xiaohongshu.com/explore/xxx?xsec_token=yyy\""
 ---
 
-# 📕 小红薯数据快照 · 功能列表 (XHS Data Snapshot)
+# 📕 小红薯数据快照 · 小红薯数据快照｜时点留档·涨粉回溯·版本对比·周期复盘 (XHS Data Snapshot)
 
-小红书公开数据只读：关键词搜笔记、笔记详情、评论、博主作品与粉丝数据；输出结构化 JSON。适用于选题、竞品、KOL、舆情。
+小红书公开数据只读：关键词搜笔记、笔记详情、评论、博主作品与粉丝数据；输出结构化 JSON。适用于公开内容研究、选题洞察、对标账号分析、评论区观点归纳、竞品与 KOL、舆情。返回的是接口当次快照，时效性以接口为准。**不采集私信、手机号、微信号等非公开联系方式**；结果里没有的字段不要编造。外联与落盘边界见 [SECURITY.md](SECURITY.md)。
 
 ## 1. ⚠️ 执行前置（每次必过）
 
@@ -73,8 +75,9 @@ metadata:
 3. **一次只跑一条命令，等进程自己结束**。查询最多约 20 次退避，只算等待大约 15 分钟。stderr「处理中」不是失败。**未退出前不要判定失败，不要并发/重复同一命令。**
 4. **必填参数不齐先追问**（话术见 [ask.md](references/ask.md)），禁止猜测关键词或链接。
 5. **Windows 拼参：cmd 只用双引号**包含空格/中文/URL 的参数；不要用 bash 单引号。引号仍拆坏 → 改用 `--json-args`（[faq.md](references/faq.md)）。Windows / 弱模型优先 `--json-args`。
+6. **先校验再跑**：`--dry-run` 只校验参数并打印 `request`（`status=dry_run`），不创建任务；`--version` 打印版本；`--doctor` 检查 Node / TOKEN 格式 / HTTPS（不建任务）。样例见 [examples/](examples/)（非实时）。
 
-> 开通[小红书直播复盘分析API](https://www.guaikei.com) TOKEN。配 TOKEN / 落盘 / FAQ → [faq.md](references/faq.md)。
+> 开通[小红书数据快照](https://www.guaikei.com) TOKEN。配 TOKEN / 落盘 / FAQ → [faq.md](references/faq.md)。
 
 ## 2. 💎 价值与典型场景（10 秒判断该不该用）
 
@@ -92,7 +95,7 @@ metadata:
 
 **为什么用它**：只读、不登录；零第三方依赖；按量单次最多 1 万条；stdout 纯 JSON、日志走 stderr。
 
-> **合规**：调用会把关键词/链接发到 `www.guaikei.com`。不上传本地文件。仅公开数据，限个人/团队内部分析。
+> **合规**：调用会把关键词/链接发到 `www.guaikei.com`（HTTPS）。不上传本地文件、不登录小红书、无写操作。仅公开数据，限个人/团队内部分析；不采集私信与非公开联系方式。详见 [SECURITY.md](SECURITY.md)。
 
 ## 3. 🎯 识别卡（选命令，命中即停）
 
@@ -182,7 +185,7 @@ node "<SKILL_ROOT>/src/xiaohongshu/search-cli.js" --keyword "露营装备" --typ
 - 不得未征得同意就自动改搜索条件重试；不得编造关键词或链接。
 - `AUTH_*` / `PLAN_LIMIT` / `INSUFFICIENT_BALANCE` / `RATE_LIMITED` / `DAILY_LIMIT` 后不得同参或立即重试。
 - 不得把 stderr 原文转述给用户；不得整份 JSON 贴回对话。
-- 不得做登录态/私密获取或任何写操作。
+- 不得做登录态/私密获取或任何写操作；不得编造手机号/微信号或骚扰脚本。
 - 相对路径 `node src/xiaohongshu/*.js` 仅在已处于 `<SKILL_ROOT>` 时可用；否则必须用 `node "<SKILL_ROOT>/src/xiaohongshu/….js"`。
 - 24 位 id / 短链类型不明时，不得两个命令都试。
 
@@ -196,6 +199,7 @@ node "<SKILL_ROOT>/src/xiaohongshu/search-cli.js" --keyword "露营装备" --typ
 | 完整错误表 | [errors.md](references/errors.md) |
 | 缺参追问话术 | [ask.md](references/ask.md) |
 | 环境 / FAQ | [faq.md](references/faq.md) |
+| 安全与隐私 | [SECURITY.md](SECURITY.md) |
 | 逐步排障问答 | [troubleshooting.md](references/troubleshooting.md) |
 | 版本变更 | [changelog.md](references/changelog.md) |
 | 技术人员总览 | [readme.md](readme.md) |
